@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="790" viewBox="0 0 440 790" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="440" height="790" fill="#0f172a"/>
+
+  <!-- Header -->
+  <text x="16" y="40" fill="#e2e8f0" font-size="20" font-weight="700">AquaTemp Wärmepumpe</text>
+  <circle cx="22" cy="58" r="5" fill="#34d399"/>
+  <text x="33" y="63" fill="#94a3b8" font-size="12">WF2105180180 · verbunden</text>
+  <text x="424" y="63" text-anchor="end" fill="#94a3b8" font-size="12">aktualisiert 14:23:05</text>
+
+  <!-- Hero card -->
+  <rect x="16" y="80" width="408" height="312" rx="18" fill="#1e293b"/>
+  <text x="32" y="112" fill="#94a3b8" font-size="12">Status</text>
+  <text x="32" y="135" fill="#e2e8f0" font-size="17" font-weight="600">Heizen</text>
+  <rect x="296" y="98" width="112" height="44" rx="14" fill="#34d399"/>
+  <text x="352" y="126" text-anchor="middle" fill="#0b1220" font-size="16" font-weight="700">AN</text>
+
+  <text x="220" y="172" text-anchor="middle" fill="#94a3b8" font-size="12">Solltemperatur</text>
+  <text x="220" y="228" text-anchor="middle" fill="#e2e8f0" font-size="56" font-weight="700">29<tspan font-size="22" fill="#94a3b8" font-weight="500">°C</tspan></text>
+
+  <!-- Stepper + Slider -->
+  <circle cx="48" cy="270" r="26" fill="#273449"/>
+  <text x="48" y="279" text-anchor="middle" fill="#e2e8f0" font-size="28" font-weight="600">−</text>
+  <circle cx="392" cy="270" r="26" fill="#273449"/>
+  <text x="392" y="279" text-anchor="middle" fill="#e2e8f0" font-size="26" font-weight="600">+</text>
+  <rect x="86" y="267" width="268" height="6" rx="3" fill="#334155"/>
+  <rect x="86" y="267" width="166" height="6" rx="3" fill="#fb923c"/>
+  <circle cx="252" cy="270" r="10" fill="#fb923c"/>
+
+  <!-- Modes -->
+  <g font-size="14" font-weight="600">
+    <rect x="32" y="332" width="120" height="40" rx="12" fill="#38bdf8"/>
+    <text x="92" y="357" text-anchor="middle" fill="#0b1220">Heizen</text>
+    <rect x="160" y="332" width="120" height="40" rx="12" fill="none" stroke="#334155"/>
+    <text x="220" y="357" text-anchor="middle" fill="#94a3b8">Kühlen</text>
+    <rect x="288" y="332" width="120" height="40" rx="12" fill="none" stroke="#334155"/>
+    <text x="348" y="357" text-anchor="middle" fill="#94a3b8">Auto</text>
+  </g>
+
+  <!-- Sensor tiles -->
+  <g>
+    <!-- helper: each tile rect + label + value -->
+    <!-- Row 1 -->
+    <rect x="16" y="406" width="199" height="70" rx="14" fill="#1e293b"/>
+    <text x="30" y="430" fill="#94a3b8" font-size="12">Eingang (Wasser)</text>
+    <text x="30" y="458" fill="#e2e8f0" font-size="22" font-weight="600">32.0<tspan font-size="13" fill="#94a3b8" font-weight="500"> °C</tspan></text>
+    <rect x="225" y="406" width="199" height="70" rx="14" fill="#1e293b"/>
+    <text x="239" y="430" fill="#94a3b8" font-size="12">Auslauf (Wasser)</text>
+    <text x="239" y="458" fill="#e2e8f0" font-size="22" font-weight="600">32.0<tspan font-size="13" fill="#94a3b8" font-weight="500"> °C</tspan></text>
+    <!-- Row 2 -->
+    <rect x="16" y="486" width="199" height="70" rx="14" fill="#1e293b"/>
+    <text x="30" y="510" fill="#94a3b8" font-size="12">Außentemperatur</text>
+    <text x="30" y="538" fill="#e2e8f0" font-size="22" font-weight="600">22.0<tspan font-size="13" fill="#94a3b8" font-weight="500"> °C</tspan></text>
+    <rect x="225" y="486" width="199" height="70" rx="14" fill="#1e293b"/>
+    <text x="239" y="510" fill="#94a3b8" font-size="12">Verdampfer (Coil)</text>
+    <text x="239" y="538" fill="#e2e8f0" font-size="22" font-weight="600">21.5<tspan font-size="13" fill="#94a3b8" font-weight="500"> °C</tspan></text>
+    <!-- Row 3 -->
+    <rect x="16" y="566" width="199" height="70" rx="14" fill="#1e293b"/>
+    <text x="30" y="590" fill="#94a3b8" font-size="12">Saugleitung</text>
+    <text x="30" y="618" fill="#e2e8f0" font-size="22" font-weight="600">25.5<tspan font-size="13" fill="#94a3b8" font-weight="500"> °C</tspan></text>
+    <rect x="225" y="566" width="199" height="70" rx="14" fill="#1e293b"/>
+    <text x="239" y="590" fill="#94a3b8" font-size="12">Abgas</text>
+    <text x="239" y="618" fill="#e2e8f0" font-size="22" font-weight="600">26.0<tspan font-size="13" fill="#94a3b8" font-weight="500"> °C</tspan></text>
+    <!-- Row 4 full -->
+    <rect x="16" y="646" width="408" height="70" rx="14" fill="#1e293b"/>
+    <text x="30" y="670" fill="#94a3b8" font-size="12">Verdichter</text>
+    <text x="30" y="698" fill="#e2e8f0" font-size="22" font-weight="600">0<tspan font-size="13" fill="#94a3b8" font-weight="500"> Hz</tspan></text>
+    <text x="410" y="670" text-anchor="end" fill="#94a3b8" font-size="12">Strom</text>
+    <text x="410" y="698" text-anchor="end" fill="#e2e8f0" font-size="22" font-weight="600">0.1<tspan font-size="13" fill="#94a3b8" font-weight="500"> A</tspan></text>
+  </g>
+
+  <text x="220" y="752" text-anchor="middle" fill="#64748b" font-size="11">AquaTemp · lokal · cloud-frei</text>
+</svg>

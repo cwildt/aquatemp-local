@@ -1,0 +1,15 @@
+{
+  "name": "aquatemp-local",
+  "version": "1.0.0",
+  "description": "Lokale, cloud-freie Steuerung von AquaTemp / PHNIX Wärmepumpen über MQTT",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "analyze": "node analyze.js",
+    "decode": "node decode_status.js"
+  },
+  "dependencies": {
+    "mqtt": "^5.3.4"
+  },
+  "license": "MIT"
+}

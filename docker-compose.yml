@@ -1,0 +1,21 @@
+services:
+  mosquitto:
+    image: eclipse-mosquitto
+    container_name: mosquitto
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      - ./mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf
+      - mosquitto-data:/mosquitto/data
+
+  aquatemp:
+    build: ./aquatemp
+    container_name: aquatemp
+    restart: unless-stopped
+    network_mode: host
+    env_file: .env
+    depends_on:
+      - mosquitto
+
+volumes:
+  mosquitto-data:

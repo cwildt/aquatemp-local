@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" font-family="DejaVu Sans, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#fb923c"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+
+  <!-- Wasser-Wellen -->
+  <g opacity="0.18" stroke="#38bdf8" stroke-width="3" fill="none">
+    <path d="M0 250 Q 75 220 150 250 T 300 250 T 450 250 T 600 250 T 750 250 T 900 250 T 1050 250 T 1200 250"/>
+    <path d="M0 275 Q 75 245 150 275 T 300 275 T 450 275 T 600 275 T 750 275 T 900 275 T 1050 275 T 1200 275"/>
+  </g>
+
+  <!-- Symbol: Wärmepumpe + Heat -->
+  <g transform="translate(80,96)">
+    <rect x="0" y="0" width="128" height="128" rx="22" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+    <circle cx="64" cy="64" r="40" fill="none" stroke="#38bdf8" stroke-width="6"/>
+    <g stroke="#38bdf8" stroke-width="6" stroke-linecap="round">
+      <line x1="64" y1="40" x2="64" y2="88"/>
+      <line x1="40" y1="64" x2="88" y2="64"/>
+      <line x1="48" y1="48" x2="80" y2="80"/>
+      <line x1="80" y1="48" x2="48" y2="80"/>
+    </g>
+    <!-- Hitze-Wellen -->
+    <g stroke="#fb923c" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.95">
+      <path d="M104 18 q 10 8 0 16 q -10 8 0 16"/>
+      <path d="M120 14 q 12 10 0 20 q -12 10 0 20"/>
+    </g>
+  </g>
+
+  <!-- Titel -->
+  <text x="248" y="150" fill="#e2e8f0" font-size="62" font-weight="700">AquaTemp Local</text>
+  <rect x="250" y="168" width="300" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="250" y="210" fill="#94a3b8" font-size="25">Cloud-freie lokale Steuerung für AquaTemp / PHNIX Wärmepumpen</text>
+
+  <!-- Badges -->
+  <g font-size="20" fill="#0b1220" font-weight="600">
+    <g transform="translate(250,236)">
+      <rect width="92" height="34" rx="17" fill="#38bdf8"/><text x="46" y="23" text-anchor="middle">MQTT</text>
+    </g>
+    <g transform="translate(352,236)">
+      <rect width="104" height="34" rx="17" fill="#34d399"/><text x="52" y="23" text-anchor="middle">Docker</text>
+    </g>
+    <g transform="translate(466,236)">
+      <rect width="200" height="34" rx="17" fill="#fb923c"/><text x="100" y="23" text-anchor="middle">Home Assistant</text>
+    </g>
+    <g transform="translate(676,236)">
+      <rect width="118" height="34" rx="17" fill="#a78bfa"/><text x="59" y="23" text-anchor="middle">No Cloud</text>
+    </g>
+  </g>
+</svg>

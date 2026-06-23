@@ -1,0 +1,15 @@
+# Geheimnisse / lokale Konfiguration
+.env
+aquatemp/seeds.json
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Logs / Captures
+*.log
+mqtt_capture.log
+
+# OS
+.DS_Store
+Thumbs.db
